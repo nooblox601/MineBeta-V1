@@ -1,3 +1,5 @@
+![MineBeta - Logo](file%20(1).png)
+
 # MineBeta
 
 **Minecraft Beta 1.8.1 — Nooblox Edition**
@@ -22,13 +24,13 @@ Desenvolvido por **Nooblox**.
 
 - Windows 10 ou superior.
 - Java 8 (64 bits recomendado).
-- Conexão com a internet para recursos que ainda dependem de serviços externos.
+- Conexão com a internet para recursos que dependem de serviços externos.
 
 ## Como executar
 
 1. Instale o Java 8.
 2. Baixe o arquivo `Beta-1.8.1-Nooblox.jar`.
-3. Execute o arquivo com dois cliques ou pelo terminal:
+3. Execute pelo terminal:
 
 ```bat
 java -jar Beta-1.8.1-Nooblox.jar
@@ -56,3 +58,4 @@ MineBeta é um projeto independente e não oficial. Minecraft é uma marca regis
 ---
 
 **MineBeta — Reviva a experiência Minecraft Beta 1.8.1.**
+:::
